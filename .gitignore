@@ -1,0 +1,7 @@
+.vscode
+myenv
+yolo_to_lite.py
+hey.txt
+yolov8x.onnx
+yolov8x.pt
+hardware_env
